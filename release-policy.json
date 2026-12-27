@@ -1,5 +1,5 @@
 {
-  "latest": "0.4.0",
+  "latest": "0.4.1",
   "minSupported": "0.0.0",
-  "notes": "Sửa lỗi mất số khi bật bộ gõ tiếng Việt. Chú thích ký hiệu (KH) đọc được rõ. Thêm tuổi vàng 23K và 12K."
+  "notes": "Tiền công có dấu phẩy ngăn hàng nghìn (150,000). Sửa lỗi mất chữ khi gõ tên bằng tiếng Việt."
 }
