@@ -1,5 +1,5 @@
 {
-  "latest": "0.4.1",
+  "latest": "0.5.0",
   "minSupported": "0.0.0",
-  "notes": "Tiền công có dấu phẩy ngăn hàng nghìn (150,000). Sửa lỗi mất chữ khi gõ tên bằng tiếng Việt."
+  "notes": "Thêm tuổi vàng 10K và 416. Tem và màn hình có khoảng cách giữa số và đơn vị: 0,5 chỉ, 15 ly."
 }
