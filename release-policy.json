@@ -1,5 +1,5 @@
 {
-  "latest": "0.7.0",
+  "latest": "0.8.0",
   "minSupported": "0.0.0",
-  "notes": "Thêm tuổi vàng 458, có dãy mã riêng."
+  "notes": "Loại hàng Nhẫn trơn đổi thành Vòng đính đá; món cũ giữ nguyên tên và mã."
 }
