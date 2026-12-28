@@ -1,5 +1,5 @@
 {
-  "latest": "0.6.0",
+  "latest": "0.7.0",
   "minSupported": "0.0.0",
-  "notes": "In hàng loạt 10 đến 100 tem cùng thông tin, mỗi tem một mã; dừng và in tiếp được."
+  "notes": "Thêm tuổi vàng 458, có dãy mã riêng."
 }
